@@ -1,0 +1,61 @@
+sources:
+  - id: medipol_student_home
+    title: Medipol Student Page
+    url: https://www.medipol.edu.tr/en/student
+    type: web
+    language: en
+    category: student_services
+  - id: medipol_registrars_office
+    title: Medipol Registrars Office
+    url: https://www.medipol.edu.tr/en/student/registrars-office
+    type: web
+    language: en
+    category: registration
+  - id: medipol_guideline
+    title: Medipol Active Students Guideline
+    url: https://www.medipol.edu.tr/en/active-students/guideline
+    type: web
+    language: en
+    category: regulations
+  - id: medipol_course_guide
+    title: Medipol Course Guide
+    url: https://www.medipol.edu.tr/en/active-students/course-guide
+    type: web
+    language: en
+    category: course_guide
+  - id: medipol_course_selection_tr
+    title: Medipol Course Selection Procedures
+    url: https://www.medipol.edu.tr/ogrenci/ders-secim-islemleri
+    type: web
+    language: tr
+    category: course_selection
+  - id: medipol_fees_quotas_tr
+    title: Medipol Scores Quotas and Fees
+    url: https://www.medipol.edu.tr/ogrenci/aday-ogrenci/puanlar-kontenjanlar-ve-ucretler-0
+    type: web
+    language: tr
+    category: fees_scholarships
+  - id: medipol_general_admission_tr
+    title: Medipol General Registration and Admission Conditions
+    url: https://www.medipol.edu.tr/akts-bilgi-paketi/universite-hakkinda/genel-kayit-ve-kabul-kosullari
+    type: web
+    language: tr
+    category: registration
+  - id: medipol_midwifery_program
+    title: Medipol Midwifery Program Information
+    url: https://www.medipol.edu.tr/en/academics/undergraduate-schools/health-sciences/departments/midwifery/program-information
+    type: web
+    language: en
+    category: graduation
+  - id: medipol_medicine_program
+    title: Medipol Medicine Program Information
+    url: https://www.medipol.edu.tr/en/academics/undergraduate-schools/school-of-medicine/program-information
+    type: web
+    language: en
+    category: graduation
+  - id: medipol_english_prep_handbook
+    title: Medipol English Preparatory Program Student Handbook 2025-2026
+    url: https://www.medipol.edu.tr/sites/default/files/document/2025-2026_Mdpl_Lang_school_Ogrenci_El_Kitabi.pdf
+    type: pdf
+    language: en-tr
+    category: preparatory_school

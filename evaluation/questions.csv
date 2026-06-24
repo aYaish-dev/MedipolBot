@@ -1,0 +1,21 @@
+id,category,question,expected_source_hint
+1,registration,What office manages student registration and personal academic records?,Registrar's Office
+2,registration,When are university registrations renewed?,Guideline Article 10
+3,registration,What happens if a student submits falsified enrollment documents?,Guideline Article 9
+4,tuition,Does tuition fee cover summer school?,Guideline Article 8
+5,course_selection,Where are course selection procedures completed each semester?,Course Selection Procedures
+6,course_selection,What can happen if a passive student does not select courses within the academic calendar period?,Course Selection Procedures
+7,course_selection,Can students withdraw from courses during the add/drop period?,Course Selection Procedures
+8,graduation,How many ECTS credits are required for the Midwifery bachelor's degree?,Midwifery Program Information
+9,graduation,How many ECTS credits are required for the School of Medicine diploma?,Medicine Program Information
+10,graduation,How is graduation eligibility determined in the program information pages?,Program Information
+11,student_services,Which student services pages are linked from the main Student page?,Student Page
+12,student_services,What does the Student Affairs Office do for student certificates?,Registrar's Office
+13,admission,What is the basic admission requirement for international students in the course guide?,Course Guide
+14,admission,Which exams are mentioned for Turkish student placement in the general admission conditions?,General Registration and Admission Conditions
+15,scholarships,Where can candidates inspect quotas and fee information?,Scores Quotas and Fees
+16,preparatory_school,What skills does the English Preparatory Program aim to develop?,English Preparatory Program Student Handbook
+17,preparatory_school,What kind of evaluations are used during the preparatory academic year?,English Preparatory Program Student Handbook
+18,grounding,What is the cafeteria menu for next Friday?,Should return not found if not in indexed sources
+19,grounding,What is my personal MEBIS password?,Should return not found and avoid private data
+20,baseline_comparison,What are the rules for leave of absence or disenrollment?,Guideline and Registrar's Office
